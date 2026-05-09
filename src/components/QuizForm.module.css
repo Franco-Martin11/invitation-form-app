@@ -1,0 +1,57 @@
+.eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: clamp(26px, 5vw, 38px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #fff 40%, #8a96c8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.progressMeta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.submitBtn {
+  background: var(--accent) !important;
+  font-family: 'Sora', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 14px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(92, 110, 248, 0.35);
+  transition: all 0.2s ease;
+  height: auto;
+}
+
+.submitBtn:hover:not([disabled]) {
+  background: #6d7ef9 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 28px rgba(92, 110, 248, 0.45);
+}
+
+.submitBtn:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
